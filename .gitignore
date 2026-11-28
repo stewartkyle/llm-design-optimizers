@@ -1,0 +1,5 @@
+v3/venv/
+__pycache__/
+v3/runs/
+# Demo outputs (generated artifacts)
+v3/demos/*/output/
