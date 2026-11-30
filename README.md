@@ -35,7 +35,7 @@ export OPENROUTER_API_KEY=<your-key>     # gpt-oss through OpenRouter
 
 ## Reproducing the thesis results
 
-The run records (every run's configuration, per-iteration history, best designs, Pareto archives, and the full LLM transcripts) are archived at **[DATA LINK TO BE ADDED]**. Extract them into `v3/runs/` and open them in the web UI's Run Browser.
+The run records (every run's configuration, per-iteration history, best designs, Pareto archives, and the full LLM transcripts) are archived at https://drive.google.com/drive/folders/1VH7P1NsCp7Dy_HTQxabpKJ1hkzpeWQ90. Extract them into `v3/runs/` and open them in the web UI's Run Browser.
 
 To re-run the experiments, use the batch runner. It skips the LLM rows by default, and `--include-llm` adds them (these call the provider APIs, which cost money). `--list` prints the plan without running anything.
 
